@@ -271,7 +271,6 @@ brettl_modern/
 
 **Brettl-Hupfers Ski & Sports Club**
 - **Address**: 1 George Street, Bartlett Village, NH
-- **Phone**: (603) 374-9242
 - **Email**: brettl.hupfers@gmail.com
 - **Facebook**: [@brettl.hupfers](https://www.facebook.com/brettl.hupfers)
 
