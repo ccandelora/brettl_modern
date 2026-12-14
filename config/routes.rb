@@ -4,7 +4,13 @@ Rails.application.routes.draw do
   end
   root "welcome#index"
 
-  devise_for :users
+  devise_for :users, skip: :registrations
+
+  # Existing members can manage their accounts. Admin::UsersController handles creation.
+  devise_scope :user do
+    resource :user_registration, path: "users", controller: "devise/registrations",
+             only: [ :edit, :update, :destroy ]
+  end
 
   get "about", to: "about#index"
   get "membership", to: "static#membership"
